@@ -1,0 +1,53 @@
+
+#!/bin/bash
+
+echo "LINUX FILE AND DIRECTORY OPERATIONS"
+
+# Display current directory
+echo "Current Directory:"
+pwd
+
+# Create a directory
+mkdir -p Directory1
+echo "Directory created successfully."
+
+# Create files
+touch file1.txt file2.txt
+echo "Files created successfully."
+
+# Write content into a file
+echo "Welcome to Operating System Lab" > file1.txt
+
+# Display file content
+echo "File Content:"
+cat file1.txt
+
+# Copy a file
+cp file1.txt copy.txt
+echo "File copied successfully."
+
+# Rename a file
+mv file2.txt renamed.txt
+echo "File renamed successfully."
+
+# List files and directories
+echo "Directory Listing:"
+ls -l
+
+# Change file permissions
+chmod 755 file1.txt
+echo "File permissions changed."
+
+# Display file permissions
+ls -l file1.txt
+
+# Remove a file
+rm renamed.txt
+echo "File removed successfully."
+
+# Remove a directory
+mkdir -p Directory2
+rmdir Directory2
+echo "Empty directory removed successfully."
+
+echo "Experiment 1 completed."
