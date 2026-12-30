@@ -1,0 +1,34 @@
+#!/bin/bash
+
+echo "COMMAND PIPELINES AND REDIRECTION"
+
+# Create a sample file
+echo "Welcome to Linux" > input.txt
+echo "Operating System" >> input.txt
+echo "Shell Scripting" >> input.txt
+
+# Display file content
+echo "File Content:"
+cat input.txt
+
+# Input redirection
+echo "Input Redirection:"
+wc -l < input.txt
+
+# Output redirection
+echo "Output Redirection:"
+ls -l > output.txt
+echo "Output saved in output.txt"
+
+# Append output
+echo "Additional Information" >> output.txt
+
+# Command pipeline
+echo "Pipeline Output:"
+cat input.txt | grep "Linux"
+
+# Count words
+echo "Word Count:"
+cat input.txt | wc -w
+
+echo "Experiment Completed Successfully"
