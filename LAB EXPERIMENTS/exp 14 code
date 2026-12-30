@@ -1,0 +1,12 @@
+#!/bin/bash
+
+echo "ERROR: File not found" > system.log
+echo "INFO: System started" >> system.log
+echo "ERROR: Permission denied" >> system.log
+echo "WARNING: Low memory" >> system.log
+
+echo "Error Messages:"
+grep -i "error" system.log
+
+echo "Total Error Count:"
+grep -ic "error" system.log
