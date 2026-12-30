@@ -1,0 +1,25 @@
+#!/bin/bash
+
+while true
+do
+    echo "----- LINUX ADMINISTRATION -----"
+    echo "1. Display Date"
+    echo "2. Display Current User"
+    echo "3. Display Disk Usage"
+    echo "4. Display Memory Usage"
+    echo "5. List Files"
+    echo "6. Exit"
+
+    echo "Enter your choice:"
+    read ch
+
+    case $ch in
+        1) date ;;
+        2) whoami ;;
+        3) df -h ;;
+        4) free -h ;;
+        5) ls -l ;;
+        6) echo "Exiting..."; break ;;
+        *) echo "Invalid Choice" ;;
+    esac
+done
