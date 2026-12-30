@@ -1,0 +1,8 @@
+touch sample.txt
+ls -l sample.txt
+
+chmod 755 sample.txt
+ls -l sample.txt
+
+chmod 644 sample.txt
+ls -l sample.txt
