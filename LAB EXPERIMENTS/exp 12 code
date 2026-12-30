@@ -1,0 +1,35 @@
+#!/bin/bash
+
+echo "USER ACCOUNT AND GROUP MANAGEMENT"
+
+# Create a new user
+sudo useradd -m student
+
+echo "User created successfully"
+
+# Set user password
+sudo passwd student
+
+# Create a new group
+sudo groupadd college
+
+echo "Group created successfully"
+
+# Add user to group
+sudo usermod -aG college student
+
+echo "User added to group successfully"
+
+# Display user information
+echo "User Information:"
+id student
+
+# Display group information
+echo "Group Information:"
+getent group college
+
+# Display all users
+echo "User List:"
+cut -d: -f1 /etc/passwd
+
+echo "User and Group Management Completed"
