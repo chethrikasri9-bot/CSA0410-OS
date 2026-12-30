@@ -1,0 +1,15 @@
+#!/bin/bash
+
+mkdir -p backup
+mkdir -p original
+
+echo "Linux Backup Test" > original/file.txt
+
+cp -r original/* backup/
+
+echo "Backup completed successfully"
+
+mkdir -p recovery
+cp -r backup/* recovery/
+
+echo "Files recovered successfully"
