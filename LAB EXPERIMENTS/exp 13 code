@@ -1,0 +1,19 @@
+#include <stdio.h>
+#include <sys/stat.h>
+
+int main()
+{
+    struct stat file;
+
+    if (stat("sample.txt", &file) == 0)
+    {
+        printf("File Size: %ld bytes\n", file.st_size);
+        printf("File Permissions: %o\n", file.st_mode & 0777);
+    }
+
+    chmod("sample.txt", 0644);
+
+    printf("File permissions modified successfully");
+
+    return 0;
+}
