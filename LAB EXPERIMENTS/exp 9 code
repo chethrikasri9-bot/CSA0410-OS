@@ -1,10 +1,29 @@
+
 #!/bin/bash
 
-echo "CPU Usage:"
+echo "================================"
+echo " SYSTEM RESOURCE MONITORING"
+echo "================================"
+
+# Display CPU utilization
+echo ""
+echo "CPU UTILIZATION:"
 top -bn1 | grep "Cpu(s)"
 
-echo "Memory Usage:"
+# Display memory utilization
+echo ""
+echo "MEMORY UTILIZATION:"
 free -h
 
-echo "Disk Usage:"
+# Display disk utilization
+echo ""
+echo "DISK UTILIZATION:"
 df -h
+
+# Display system uptime
+echo ""
+echo "SYSTEM UPTIME:"
+uptime
+
+echo ""
+echo "Monitoring Completed Successfully"
