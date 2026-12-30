@@ -1,15 +1,33 @@
 #!/bin/bash
 
-mkdir -p backup
+echo "AUTOMATED FILE BACKUP AND RECOVERY"
+
+# Create required directories
 mkdir -p original
+mkdir -p backup
+mkdir -p recovery
 
-echo "Linux Backup Test" > original/file.txt
+# Create a sample file
+echo "Welcome to Linux File Backup" > original/file.txt
 
+echo "Original file created successfully"
+
+# Display original file
+echo "Original File Content:"
+cat original/file.txt
+
+# Perform backup
 cp -r original/* backup/
 
 echo "Backup completed successfully"
 
-mkdir -p recovery
+# Perform recovery
 cp -r backup/* recovery/
 
-echo "Files recovered successfully"
+echo "Recovery completed successfully"
+
+# Display recovered file
+echo "Recovered File Content:"
+cat recovery/file.txt
+
+echo "Backup and Recovery Completed"
